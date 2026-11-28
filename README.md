@@ -2,6 +2,8 @@
 
 An MCP tool named `search_records` changes from read-only to mutating and starts requiring `workspaceId`. This runnable example shows the findings that reach a pull request before the change ships. All captures are synthetic.
 
+If you are preparing for the February 1, 2027 Google Workspace agent-access changes or the April 1 billing rollout, [run these same fixtures in your browser](https://agentcaliper.com/guides/google-workspace-mcp-2027-readiness?ac_source=github-example#workspace-example-heading). Use the pull request below to see the equivalent CI result. [Google’s rollout and quota details](https://developers.google.com/workspace/guides/quota-usage-tiers)
+
 ## Run the example
 
 1. Start with the passing workflow on `main`, where the candidate matches the approved contract.
@@ -18,4 +20,4 @@ The [$149 Team Governance Pack](https://agentcaliper.com/team-governance/?ac_sou
 node verify-sample.mjs
 ```
 
-The Team Governance Pack adds approval lockfiles, cross-protocol policies, and self-contained HTML, Markdown, and signed JSON review records. Its paid CLI and private signing key are separate from this public example. The [Workspace migration guide](https://agentcaliper.com/guides/google-workspace-mcp-2027-readiness) explains the Google Workspace rollout and how to adapt the check.
+The Team Governance Pack adds approval lockfiles, cross-protocol policies, and self-contained HTML, Markdown, and signed JSON review records. Its paid CLI and private signing key are separate from this public example.
