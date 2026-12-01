@@ -23,7 +23,7 @@ jobs:
       - name: Download and verify the free AgentCaliper CLI
         run: |
           curl -fsSL --retry 2 --max-time 60 \
-            https://github.com/sonoflin/agentcaliper-release-example/releases/download/v0.5.0/agentcaliper-check.mjs \
+            https://github.com/publicparkbench/agentcaliper-release-example/releases/download/v0.5.0/agentcaliper-check.mjs \
             -o "$RUNNER_TEMP/agentcaliper-check.mjs"
           echo "5bfb24d07d6b173dfb09787ba472ca5822b03cbece045056a349324fd972f0e7  $RUNNER_TEMP/agentcaliper-check.mjs" | sha256sum -c -
       - name: Compare the public example candidate to the approved tool contract
